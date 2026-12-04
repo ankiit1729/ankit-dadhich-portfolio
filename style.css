@@ -14,8 +14,8 @@ h1,h2,h3,h4,p,figure{margin:0}
 .skip:focus{transform:none}
 .top{min-height:var(--header-height);display:flex;justify-content:space-between;align-items:center;border-bottom:1px solid var(--line);gap:18px}
 .brand{display:inline-flex;align-items:center;gap:10px;font-weight:800}
-.brand-photo{position:relative;flex:0 0 40px;width:40px;height:40px;overflow:hidden;border:1px solid #5b7345;border-radius:50%}
-.brand-photo img{position:absolute;top:50%;left:50%;width:185%;max-width:none;transform:translate(-51%,-28%)}
+.brand-photo{position:relative;flex:0 0 40px;width:40px;height:40px;overflow:hidden;border-radius:50%}
+.brand-photo img{position:absolute;top:50%;left:50%;width:200%;max-width:none;transform:translate(-51%,-28%)}
 .top a{text-decoration:none}
 nav{display:flex;align-items:center;gap:clamp(15px,3vw,42px)}
 nav a,.footer{color:var(--muted);font-size:.9rem}
